@@ -1,0 +1,51 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Electron build output
+dist/
+build/
+out/
+
+# Package build outputs
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.exe
+*.zip
+
+# User data and cache
+trace-history.xml
+window-state.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backup and temporary files
+*.backup
+*.backup2
+*.temp
+*.bak
+*.old
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
